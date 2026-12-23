@@ -62,7 +62,7 @@ The reasoning behind each choice is in [design decisions](docs/decisions.md).
 
 **A developer couldn't deploy at first.** The deployment form reported that resource providers weren't registered. On a new subscription, services have to be registered first, and a Contributor on one resource group can't do that. I registered `Microsoft.Network`, `Microsoft.Compute` and `Microsoft.Storage` as the subscription owner, and the deployment worked.
 
-**A policy that didn't match its name.** My "Canada only" policy first allowed only Canada Central. I caught it when reviewing the assignment and added Canada East.
+**A policy that didn't match its name.** My "Canada only" policy first allowed only Canada Central. A review of the assignment showed the mismatch, so I added Canada East.
 
 ## What I learned
 - RBAC controls **who** can act, while Azure Policy controls **what** is allowed to exist. They fail with different errors: `AuthorizationFailed` and `RequestDisallowedByPolicy`.
